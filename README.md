@@ -4,11 +4,16 @@
 [TradersPost SDK](https://docs.traderspost.io) as always, with your address as its base URL. Your server holds the tokens and the live connections, decides
 which calls the app may make, and runs your own code. You do not need it for an app that talks to TradersPost by itself.
 
+You need .NET 8 or newer and ASP.NET Core. The package is not on nuget.org yet, so take it from its GitHub release and put it in a folder of your app:
+
 ```bash
-dotnet add package TradersPost.Relay
+curl -fL --create-dirs -o packages/TradersPost.Relay.0.1.0.nupkg https://github.com/TradersPost/traderspost-csharp-relay/releases/download/v0.1.0/TradersPost.Relay.0.1.0.nupkg
+dotnet new nugetconfig
+dotnet nuget add source ./packages --name traderspost-relay --configfile nuget.config
+dotnet add package TradersPost.Relay --version 0.1.0
 ```
 
-You need .NET 8 or newer and ASP.NET Core. The package is not on nuget.org yet: until it is, the template below brings it along.
+The template below brings it along.
 [`example/Program.cs`](https://github.com/TradersPost/traderspost-csharp-relay/blob/main/example/Program.cs) is a whole server:
 
 ```csharp
