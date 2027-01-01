@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>TradersPost.Relay</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>TradersPost</Authors>
+    <Company>TradersPost</Company>
+    <Copyright>Copyright TradersPost</Copyright>
+    <Description>What stands between the client of a trading app and TradersPost, in the server of that app.</Description>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://docs.traderspost.io</PackageProjectUrl>
+    <PackageTags>traderspost;trading;server;relay</PackageTags>
+    <RepositoryUrl>https://github.com/TradersPost/traderspost-csharp-relay.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="TradersPost" Version="0.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="TradersPost.Relay.Tests" />
+  </ItemGroup>
+
+</Project>

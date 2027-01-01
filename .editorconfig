@@ -1,0 +1,40 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{csproj,props,slnx,json,yml}]
+indent_size = 2
+
+[*.cs]
+indent_size = 4
+csharp_style_namespace_declarations = file_scoped:warning
+dotnet_diagnostic.IDE0005.severity = warning
+dotnet_diagnostic.CS1591.severity = warning
+dotnet_diagnostic.IDE0044.severity = warning
+dotnet_diagnostic.IDE0051.severity = warning
+dotnet_diagnostic.IDE0052.severity = warning
+dotnet_diagnostic.IDE0161.severity = warning
+
+# This server logs only when something is wrong, so a faster way to log would gain nothing.
+dotnet_diagnostic.CA1848.severity = none
+dotnet_diagnostic.CA1873.severity = none
+# An array for an answer that is asked for once.
+dotnet_diagnostic.CA1861.severity = none
+# The sources of tokens here have no timer and no handle, so there is nothing to give back.
+dotnet_diagnostic.CA1001.severity = none
+
+[tests/**.cs]
+dotnet_diagnostic.CS1591.severity = none
+# The name of a test is a sentence.
+dotnet_diagnostic.CA1707.severity = none
+dotnet_diagnostic.CA1711.severity = none
+# Each test has an end of its own, and is short.
+dotnet_diagnostic.xUnit1051.severity = none
+dotnet_diagnostic.CA2007.severity = none
+# A constant array in an assertion is easier to read where it stands.
+dotnet_diagnostic.CA1819.severity = none

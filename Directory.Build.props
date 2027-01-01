@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisMode>Recommended</AnalysisMode>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- Without it the build does not see a using that nobody needs. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- What a database of others says today is no reason for a build to fail. -->
+    <WarningsNotAsErrors>NU1900;NU1901;NU1902;NU1903;NU1904;NETSDK1138</WarningsNotAsErrors>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/TradersPost.Relay/TradersPost.Relay.csproj" />
+  <Project Path="tests/TradersPost.Relay.Tests/TradersPost.Relay.Tests.csproj" />
+  <Project Path="example/Example.csproj" />
+</Solution>
